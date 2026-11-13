@@ -24,3 +24,8 @@ Thumbs.db
 # generated Prisma client
 backend/src/generated/
 
+
+# Cloudflare local secrets / build output
+.dev.vars
+.dev.vars.*
+.wrangler/
